@@ -1,0 +1,8 @@
+{
+  "name": "Sweet Atelier Agadir",
+  "description": "Cake Design Agadir — Gâteaux personnalisés et créations sur-mesure pour anniversaires et occasions spéciales à Agadir, Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
